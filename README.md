@@ -97,9 +97,11 @@ El desarrollo está organizado en tareas incrementales.
 | T09 | Consultar citas de los clientes | ⏳ Pendiente |
 | T10 | Desarrollar e integrar las pantallas web | ⏳ Pendiente |
 
+
 ## Procedimiento de comprobación
 
 Cómo se comprueba cada tarea del proyecto: [docs/procedimiento-comprobacion.md](docs/procedimiento-comprobacion.md)
+
 
 ## 🚀 Instalación y ejecución
 
