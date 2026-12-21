@@ -1,14 +1,15 @@
 package org.example.barberapp.model;
 
 public class Usuario {
-    private int id;
+    private Long id;
     private String nombre;
     private String apellidos;
     private String email;
     private String telefono;
-    private String rol;
+    private String contrasena;
+    private Rol rol;
 
-    public Usuario(int id, String nombre, String apellidos, String email, String telefono, String rol){
+    public Usuario(Long id, String nombre, String apellidos, String email, String telefono, Rol rol){
         setId(id);
         setNombre(nombre);
         setApellidos(apellidos);
@@ -17,11 +18,22 @@ public class Usuario {
         setRol(rol);
     }
 
-    public int getId() {
+    public Usuario(Long id, String nombre, String apellidos, String email, String telefono,
+                   String contrasena, Rol rol){
+        setId(id);
+        setNombre(nombre);
+        setApellidos(apellidos);
+        setEmail(email);
+        setTelefono(telefono);
+        setContrasena(contrasena);
+        setRol(rol);
+    }
+
+    public Long getId() {
         return id;
     }
 
-    public void setId(int id) {
+    public void setId(Long id) {
         this.id = id;
     }
 
@@ -57,11 +69,19 @@ public class Usuario {
         this.telefono = telefono;
     }
 
-    public String getRol() {
+    public String getContrasena() {
+        return contrasena;
+    }
+
+    public void setContrasena(String contrasena) {
+        this.contrasena = contrasena;
+    }
+
+    public Rol getRol() {
         return rol;
     }
 
-    public void setRol(String rol) {
+    public void setRol(Rol rol) {
         this.rol = rol;
     }
 }

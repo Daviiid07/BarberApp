@@ -80,23 +80,6 @@ La aplicación seguirá una arquitectura cliente-servidor:
 
 El backend gestionará las reglas de negocio, como la disponibilidad de horarios, el registro de reservas y el control de acceso de los usuarios.
 
-## 📊 Estado del proyecto
-
-El desarrollo está organizado en tareas incrementales.
-
-| Tarea | Descripción | Estado |
-|---|---|---|
-| T01 | Crear y configurar Spring Boot | ✅ Completada |
-| T02 | Crear la base de datos MySQL | ✅ Completada |
-| T03 | Configurar la conexión Spring Boot–MySQL | ⏳ Pendiente |
-| T04 | Crear y consumir un endpoint REST de prueba | ✅ Completada |
-| T05 | Implementar registro e inicio de sesión | ⏳ Pendiente |
-| T06 | Gestionar horarios y bloqueos | ⏳ Pendiente |
-| T07 | Calcular disponibilidad | ⏳ Pendiente |
-| T08 | Implementar reservas | ⏳ Pendiente |
-| T09 | Consultar citas de los clientes | ⏳ Pendiente |
-| T10 | Desarrollar e integrar las pantallas web | ⏳ Pendiente |
-
 ## Procedimiento de comprobación
 
 Cómo se comprueba cada tarea del proyecto: [docs/procedimiento-comprobacion.md](docs/procedimiento-comprobacion.md)
